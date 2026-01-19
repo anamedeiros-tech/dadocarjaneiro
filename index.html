@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dado Car - Plano de Ação</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+        
+        :root {
+            --dado-orange: #f97316;
+            --dado-black: #000000;
+        }
+
+        body { 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+            background-color: #000000; 
+            color: #e2e8f0;
+            margin: 0;
+            padding: 0;
+        }
+
+        .dark-card {
+            background-color: #111111;
+            border: 1px solid #222222;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+        }
+
+        .checkbox-custom:checked + label {
+            text-decoration: line-through;
+            color: #64748b;
+        }
+
+        .status-badge {
+            font-size: 0.65rem;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: 800;
+            text-transform: uppercase;
+        }
+
+        .pulse-border {
+            border: 2px solid var(--dado-orange);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(249, 115, 22, 0.4); }
+            70% { box-shadow: 0 0 0 10px rgba(249, 115, 22, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(249, 115, 22, 0); }
+        }
+
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #000; }
+        ::-webkit-scrollbar-thumb { background: #333; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--dado-orange); }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col border-t-4 border-orange-600">
+
+    <!-- Navegação Superior -->
+    <nav class="bg-black border-b border-zinc-800 px-6 py-5">
+        <div class="max-w-5xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div>
+                    <span class="font-extrabold text-2xl tracking-tighter text-white uppercase italic">Dado <span class="text-orange-600">Car</span></span>
+                    <p class="text-[10px] font-bold text-zinc-500 tracking-[0.3em] -mt-1 uppercase">Automóveis de Confiança</p>
+                </div>
+            </div>
+            <div class="text-[10px] font-black text-orange-500 uppercase tracking-[0.2em] border border-orange-500/30 px-3 py-1 rounded">
+                Estratégia G30
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow max-w-5xl mx-auto w-full px-4 py-8">
+        
+        <!-- DESTAQUE MÁXIMO: Pit Stop G30 Pro -->
+        <div class="mb-8 bg-zinc-900 border border-orange-500/50 rounded-2xl p-6 flex flex-col sm:flex-row items-center justify-between gap-6 pulse-border">
+            <div class="flex items-center gap-5">
+                <div class="bg-orange-600 p-4 rounded-xl text-white shadow-lg shadow-orange-900/20">
+                    <i class="fas fa-rocket text-2xl"></i>
+                </div>
+                <div>
+                    <p class="text-[10px] font-black text-orange-500 uppercase tracking-[0.2em]">Evento Prioritário</p>
+                    <h2 class="text-2xl font-black text-white uppercase tracking-tighter italic">Pit Stop G30 Pro</h2>
+                    <p class="text-zinc-400 text-sm font-medium italic">Foco: Alinhamento Estratégico e Performance da Equipe</p>
+                </div>
+            </div>
+            <div class="text-center sm:text-right bg-black/40 px-6 py-3 rounded-xl border border-zinc-800">
+                <p class="text-xl font-black text-orange-500 uppercase tracking-tighter italic">27 e 28 de Janeiro</p>
+                <p class="text-[10px] text-zinc-500 uppercase tracking-widest font-bold">Horário: 18h30 às 21h (Pós-Comercial)</p>
+            </div>
+        </div>
+
+        <header class="mb-10 text-center">
+            <h1 class="text-3xl font-extrabold text-white tracking-tight mb-2 uppercase italic">Dado Car</h1>
+            <p class="text-zinc-400 font-medium italic">Planejamento Mensal e Gestão de Alta Performance</p>
+        </header>
+
+        <!-- Métricas Principais -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-8">
+            <div class="dark-card p-5 rounded-2xl flex flex-col items-center border-l-4 border-l-orange-500">
+                <p class="text-[10px] font-bold text-zinc-500 uppercase tracking-widest mb-2 text-center">Meta de Vendas</p>
+                <div class="flex items-baseline gap-2">
+                    <span class="text-3xl font-black text-white">20</span>
+                </div>
+                <p class="text-[10px] text-zinc-600 mt-1 uppercase font-bold italic">Unidades / Mês</p>
+            </div>
+            <div class="dark-card p-5 rounded-2xl flex flex-col items-center border-l-4 border-l-orange-500">
+                <p class="text-[10px] font-bold text-zinc-500 uppercase tracking-widest mb-2 text-center">Conversão</p>
+                <div class="flex items-baseline gap-2 text-center">
+                    <span class="text-xl font-black text-white italic">Foco em Leads</span>
+                </div>
+            </div>
+            <div class="dark-card p-5 rounded-2xl flex flex-col items-center">
+                <p class="text-[10px] font-bold text-zinc-500 uppercase tracking-widest mb-2">Marketing</p>
+                <div class="flex items-baseline gap-2">
+                    <span class="text-3xl font-black text-orange-500 italic">6.0</span>
+                </div>
+            </div>
+            <div class="dark-card p-5 rounded-2xl flex flex-col items-center">
+                <p class="text-[10px] font-bold text-zinc-500 uppercase tracking-widest mb-2">Comercial</p>
+                <div class="flex items-baseline gap-2">
+                    <span class="text-3xl font-black text-emerald-500 italic">8.0</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Plano de Ação Operacional -->
+        <div class="dark-card rounded-2xl overflow-hidden border border-zinc-800">
+            <div class="p-6 border-b border-zinc-800 bg-zinc-900/50 flex items-center justify-between">
+                <h2 class="text-xl font-black text-white flex items-center gap-3 uppercase tracking-tight italic">
+                    <i class="fas fa-tasks text-orange-500"></i> Plano de Ação
+                </h2>
+            </div>
+            
+            <div class="p-4 space-y-3">
+                
+                <!-- NOVO: Alinhamento de Tráfego -->
+                <div class="group flex items-center gap-4 p-4 rounded-xl hover:bg-zinc-800/50 transition-all border border-transparent hover:border-zinc-800 border-orange-500/20 bg-orange-500/5">
+                    <input type="checkbox" id="t_wirley" class="checkbox-custom w-6 h-6 rounded border-zinc-700 bg-zinc-900 text-orange-600 focus:ring-orange-500 cursor-pointer">
+                    <label for="t_wirley" class="flex-1 cursor-pointer">
+                        <span class="block text-orange-500 font-bold uppercase text-xs tracking-widest italic">Alinhamento de Tráfego Pago - Wirley</span>
+                        <span class="text-zinc-100 text-sm font-semibold italic block">Agendado: Quinta-feira, 29/01 às 14:00h.</span>
+                    </label>
+                    <span class="status-badge bg-orange-600 text-white border border-orange-500">AGENDADO</span>
+                </div>
+
+                <!-- Edição de Vídeo -->
+                <div class="group flex items-center gap-4 p-4 rounded-xl hover:bg-zinc-800/50 transition-all border border-transparent hover:border-zinc-800">
+                    <input type="checkbox" id="t_video_capcut" class="checkbox-custom w-6 h-6 rounded border-zinc-700 bg-zinc-900 text-orange-600 focus:ring-orange-500 cursor-pointer">
+                    <label for="t_video_capcut" class="flex-1 cursor-pointer">
+                        <span class="block text-zinc-100 font-bold group-hover:text-orange-500 transition-colors uppercase text-xs tracking-widest italic">Edição de Vídeo com Thairone (Capcut)</span>
+                        <span class="text-zinc-500 text-sm font-semibold italic block">Agendado: Dia 02/02. Foco na qualidade criativa dos Reels e Vídeos de Venda.</span>
+                    </label>
+                    <span class="status-badge bg-orange-600/20 text-orange-500 border border-orange-500/30">AGENDADO</span>
+                </div>
+
+                <!-- Dados de Tráfego (PENDENTE) -->
+                <div class="group flex items-center gap-4 p-4 rounded-xl hover:bg-zinc-800/50 transition-all border border-transparent hover:border-zinc-800 border-rose-500/20 bg-rose-500/5">
+                    <input type="checkbox" id="t_trafego" class="checkbox-custom w-6 h-6 rounded border-zinc-700 bg-zinc-900 text-orange-600 focus:ring-orange-500 cursor-pointer">
+                    <label for="t_trafego" class="flex-1 cursor-pointer">
+                        <span class="block text-rose-500 font-bold uppercase text-xs tracking-widest italic">Dados de Tráfego Pago - Dezembro</span>
+                        <span class="text-zinc-100 text-sm font-semibold italic block">Pendente: Enviar relatório consolidado de investimentos e leads de Dezembro.</span>
+                    </label>
+                    <span class="status-badge bg-rose-600 text-white border border-rose-500">PENDENTE</span>
+                </div>
+
+                <!-- Treino Pré-atendimento -->
+                <div class="group flex items-center gap-4 p-4 rounded-xl hover:bg-zinc-800/50 transition-all border border-transparent hover:border-zinc-800">
+                    <input type="checkbox" id="t_treino" class="checkbox-custom w-6 h-6 rounded border-zinc-700 bg-zinc-900 text-orange-600 focus:ring-orange-500 cursor-pointer">
+                    <label for="t_treino" class="flex-1 cursor-pointer">
+                        <span class="block text-orange-500 font-bold uppercase text-xs tracking-widest italic">Treinamento de Pré-atendimento</span>
+                        <span class="text-zinc-100 text-sm font-semibold italic block">Agendado: Segunda-feira, 26/01 às 10:00h.</span>
+                        <span class="text-zinc-400 text-[11px] mt-1 block leading-relaxed font-medium italic">Obs: Monitoramento imediato da aplicação prática dos scripts de atendimento. Feedback de desempenho em 29/01.</span>
+                    </label>
+                    <span class="status-badge bg-orange-600 text-white border border-orange-500">AGENDADO</span>
+                </div>
+
+                <!-- Feed Diário -->
+                <div class="group flex items-center gap-4 p-4 rounded-xl hover:bg-zinc-800/50 transition-all border border-transparent hover:border-zinc-800">
+                    <input type="checkbox" id="t_feed" class="checkbox-custom w-6 h-6 rounded border-zinc-700 bg-zinc-900 text-orange-600 focus:ring-orange-500 cursor-pointer">
+                    <label for="t_feed" class="flex-1 cursor-pointer">
+                        <span class="block text-zinc-100 font-bold group-hover:text-orange-500 transition-colors uppercase text-xs tracking-widest italic">Meta de Feed Diário (1 Conteúdo/Dia)</span>
+                        <span class="text-zinc-500 text-sm italic">Variação estratégica: Vídeo de vendas, Prova Social, Conteúdo de valor e Carrossel.</span>
+                    </label>
+                    <span class="status-badge bg-zinc-800 text-zinc-400">CONTEÚDO</span>
+                </div>
+
+                <!-- Planejamento de Live -->
+                <div class="group flex items-center gap-4 p-4 rounded-xl hover:bg-zinc-800/50 transition-all border border-transparent hover:border-zinc-800">
+                    <input type="checkbox" id="t_live" class="checkbox-custom w-6 h-6 rounded border-zinc-700 bg-zinc-900 text-orange-600 focus:ring-orange-500 cursor-pointer">
+                    <label for="t_live" class="flex-1 cursor-pointer">
+                        <span class="block text-zinc-100 font-bold group-hover:text-orange-500 transition-colors uppercase text-xs tracking-widest italic">Estratégia de Live de Vendas</span>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-4 mt-2">
+                            <ul class="text-[11px] text-zinc-500 list-disc pl-4 space-y-1 italic">
+                                <li>Convite direto a clientes indecisos (foco no modelo de interesse).</li>
+                                <li>Divulgação intensiva nos Stories (4 dias antes + dia do evento).</li>
+                            </ul>
+                            <ul class="text-[11px] text-zinc-500 list-disc pl-4 space-y-1 italic">
+                                <li>Cortes da live para Reels e follow-up ativo pós-evento com quem não comprou.</li>
+                                <li>Gravação de prova social para cada venda efetuada.</li>
+                            </ul>
+                        </div>
+                    </label>
+                    <span class="status-badge bg-zinc-800 text-zinc-400">ESTRATÉGICO</span>
+                </div>
+
+                <!-- Gideão AI -->
+                <div class="group flex items-center gap-4 p-4 rounded-xl hover:bg-zinc-800/50 transition-all border border-transparent hover:border-zinc-800">
+                    <input type="checkbox" id="t_gideao" class="checkbox-custom w-6 h-6 rounded border-zinc-700 bg-zinc-900 text-orange-600 focus:ring-orange-500 cursor-pointer">
+                    <label for="t_gideao" class="flex-1 cursor-pointer">
+                        <span class="block text-zinc-100 font-bold group-hover:text-orange-500 transition-colors uppercase text-xs tracking-widest italic">Otimizar contato via Gideão AI</span>
+                        <span class="text-zinc-500 text-sm italic">Aumentar o uso da ferramenta para acelerar a triagem e a primeira abordagem aos leads.</span>
+                    </label>
+                    <span class="status-badge bg-zinc-800 text-zinc-400">TECNOLOGIA</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Alocação de Responsabilidades -->
+        <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="bg-zinc-900 border border-zinc-800 p-6 rounded-2xl">
+                <div class="flex items-center gap-3 mb-2">
+                    <div class="w-8 h-8 rounded-full bg-orange-600 flex items-center justify-center font-bold text-xs shadow-lg shadow-orange-900/20">DC</div>
+                    <p class="text-xs font-bold text-white uppercase italic">Dado: Liderança & Gestão</p>
+                </div>
+                <p class="text-[10px] text-zinc-500 leading-relaxed uppercase">Monitoramento da equipe, cobrança de métricas e alinhamento de tráfego com Wirley (29/01).</p>
+            </div>
+            <div class="bg-zinc-900 border border-zinc-800 p-6 rounded-2xl">
+                <div class="flex items-center gap-3 mb-2">
+                    <div class="w-8 h-8 rounded-full bg-zinc-700 flex items-center justify-center font-bold text-xs">EQ</div>
+                    <p class="text-xs font-bold text-white uppercase italic">Equipe Comercial & Criativos</p>
+                </div>
+                <p class="text-[10px] text-zinc-500 leading-relaxed uppercase">Humanização das redes sociais, produção de conteúdo diário e conversão ativa de leads.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="mt-auto text-center text-zinc-600 text-[10px] py-8 uppercase tracking-[0.2em]">
+        <p>Painel de Performance Comercial | Dado Car Automóveis</p>
+    </footer>
+
+</body>
+</html>
